@@ -1,0 +1,45 @@
+{
+    "cSpell.customDictionaries": {
+        "custom-dictionary-workspace": {
+            "name": "custom-dictionary-workspace",
+            "path": "${workspaceFolder:cahyonoahmad}/.cspell/custom-dictionary-workspace.txt",
+            "addWords": true,
+            "scope": "workspace"
+        }
+    },
+    "cSpell.words": [
+        "Alfamart",
+        "Appbar",
+        "Bacground",
+        "blackdb",
+        "blackeb",
+        "buttom",
+        "cncolor",
+        "darkcolor",
+        "gamealfalaq",
+        "gamestagebackground",
+        "gamestagebackgroundnight",
+        "Gamified",
+        "gamming",
+        "hafalan",
+        "Hafaln",
+        "isdark",
+        "leavel",
+        "Lhafaln",
+        "lightcolor",
+        "madani",
+        "ontap",
+        "paymentent",
+        "QRIS",
+        "requrement",
+        "sabtitle",
+        "Settting",
+        "Strek",
+        "strock",
+        "Succes",
+        "Successfull",
+        "surahs",
+        "textcolor",
+        "whitefb"
+    ],
+}

@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "510868272515",
+    "project_id": "hamdan-1bd3d",
+    "storage_bucket": "hamdan-1bd3d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510868272515:android:4aa99375025d441aea72b6",
+        "android_client_info": {
+          "package_name": "com.example.hamdann71"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "510868272515-a3fsbdot7fm15fs89vktalr8t0vfj93v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.hamdann71",
+            "certificate_hash": "ebf150af026f4d3cc56341ea6abae39c6760b4d6"
+          }
+        },
+        {
+          "client_id": "510868272515-oiedk04oeghcmg0mn5fvsqs39i3smta1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARVEGp_CrDDbdsDjuw8h91Ktnua3tCBUw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "510868272515-oiedk04oeghcmg0mn5fvsqs39i3smta1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "510868272515-7jkh4mirr57ugjmo1n71j1kk2h4r08ua.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.hamdann71"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
